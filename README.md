@@ -1,6 +1,4 @@
-# Daniel Sun Yuan
-
-**Business operator · Applied AI engineer · Melbourne, Australia**
+<img src="assets/profile-header.svg" alt="Daniel Sun Yuan — Business operator and applied AI engineer, Melbourne, Australia" width="900" />
 
 I build practical AI and software systems around operational problems, from integrating business applications to computer vision and data infrastructure. I work across the problem definition, implementation, deployment and feedback loop.
 
