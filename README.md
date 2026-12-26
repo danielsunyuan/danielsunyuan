@@ -1,16 +1,29 @@
-## Hi there 👋
+# Daniel Sun Yuan
 
-<!--
-**danielsunyuan/danielsunyuan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business operator · Applied AI engineer · Melbourne, Australia**
 
-Here are some ideas to get you started:
+I build practical AI and software systems around operational problems, from integrating business applications to computer vision and data infrastructure. I work across the problem definition, implementation, deployment and feedback loop.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://www.danielsunyuan.com/) · [LinkedIn](https://www.linkedin.com/in/danielsunyuan)
+
+---
+
+## Selected work
+
+| Project | Focus |
+| :--- | :--- |
+| **DK Properties** | AI-assisted property operations, structured API integrations and workflow automation. |
+| **Yggdrasil** | Geospatial AI, aerial imagery processing and tree-crown instance segmentation. [Code](https://github.com/danielsunyuan/tree-crown-segmentation) |
+| **Entropy Labs** | Market-data collection infrastructure, historical replay and experimental weather-market research. |
+
+## Public engineering projects
+
+- [Tree crown segmentation](https://github.com/danielsunyuan/tree-crown-segmentation) — DINOv3, Mask R-CNN and tiled GIS inference.
+- [Producer Toolkit](https://github.com/danielsunyuan/producer-toolkit) — local audio preparation and analysis tooling.
+- [Infra Toolbox](https://github.com/danielsunyuan/infra-toolbox) — infrastructure automation and distributed compute utilities.
+- [Zorkinator](https://github.com/danielsunyuan/zorkinator) — an experimental LLM agent for navigating a text adventure.
+
+## Technical focus
+
+`Python` · REST APIs · MCP · PyTorch · Geospatial data · Docker · Ansible · GitHub Actions · LLM workflows
+
