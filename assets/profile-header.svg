@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="242" viewBox="0 0 900 242" role="img" aria-labelledby="title desc">
-<title id="title">Daniel Sun Yuan</title><desc id="desc">Applied AI, systems and operations. Melbourne, Australia.</desc>
+<title id="title">Daniel Sun Yuan · 一丹</title><desc id="desc">Applied AI, systems and operations. Melbourne, Australia.</desc>
 <rect width="900" height="242" rx="8" fill="#F1F2EF"/>
 <path d="M38 39H862 M38 202H862" stroke="#C9CECA" stroke-width="1"/>
 <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#35423F">
-<text x="40" y="25" font-size="10" letter-spacing="2.8">DANIEL SUN YUAN / PORTFOLIO</text>
+<text x="40" y="25" font-size="10" letter-spacing="2.8">DANIEL SUN YUAN / PORTFOLIO</text><text x="850" y="25" text-anchor="end" font-size="12" font-family="PingFang SC, Noto Sans CJK SC, sans-serif">一丹</text>
 <text x="39" y="106" font-size="46" font-weight="500" letter-spacing="-1.7">Daniel Sun Yuan</text>
 <text x="42" y="143" font-size="17" letter-spacing=".5">Business operator · Applied AI engineer</text>
 <text x="42" y="174" font-size="12" letter-spacing="1.7" fill="#687570">MELBOURNE, AUSTRALIA</text>
