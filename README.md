@@ -10,6 +10,8 @@ I build practical AI and software systems around operational problems, from inte
 
 ## Selected work
 
+<img src="assets/selected-work.svg" alt="Conceptual diagrams for DK Properties: connected workflows; Yggdrasil: geospatial tree-crown imagery; Entropy Labs: data collection and historical replay." width="900" />
+
 | Project | Focus |
 | :--- | :--- |
 | **DK Properties** | AI-assisted property operations, structured API integrations and workflow automation. |
